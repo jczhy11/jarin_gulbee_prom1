@@ -256,6 +256,10 @@ h1,h2,h3,p{margin:0}
 .cbox .alt:hover{background:var(--pk)}
 .cbox .cx{position:absolute;top:12px;right:14px;width:36px;height:36px;border:0;background:transparent;font-size:20px;font-weight:900;color:var(--sb)}
 
+/* 마지막 문구: 한 줄, 글자 7px 작게 */
+.endcta .big{max-width:none;font-size:clamp(19px,calc(2.6vw - 7px),33px)}
+@media (min-width:641px){.endcta .big{white-space:nowrap}}
+
 .nav{top:calc(18px + env(safe-area-inset-top,0px))}
 </style>
 </head>
